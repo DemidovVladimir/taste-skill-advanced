@@ -1,0 +1,26 @@
+{
+  "name": "@taste-skill/asset-engine",
+  "version": "1.0.0",
+  "description": "Find or generate visual assets for websites. Searches stock APIs, falls back to Nano Banana AI generation.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "asset-engine": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "find": "tsx src/cli.ts",
+    "analyze": "tsx src/analyze-cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["taste-skill", "asset", "image", "video", "ai", "nano-banana", "stock"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "dotenv": "^17.4.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}

@@ -1,0 +1,7 @@
+# Taste-Skill 2.0 -- Website Blueprints
+
+> Production-grade website prompts. Pixel-perfect specs, real copy, exact animation timings.
+
+## Skills
+
+- [Blueprint Skill](blueprint-skill/SKILL.md): Detailed website blueprints with exact typography, spacing, animation, and color specifications. Includes video backgrounds, glassmorphic effects, GSAP animations, and multi-section landing pages. Each blueprint uses business-quality copy -- no AI filler text.
